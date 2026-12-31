@@ -1,0 +1,6 @@
+(sym_lib_table (version 7)
+ (lib (name "Cube")
+ (type "KiCad")
+ (uri "${KIPRJMOD}/Cube.kicad_sym")
+ (options "")
+ (descr "")))
